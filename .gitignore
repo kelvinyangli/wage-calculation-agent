@@ -1,0 +1,52 @@
+# Local secrets and credentials (keep sanitized examples trackable)
+.env
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.key
+credentials.json
+service-account*.json
+.aws/
+.secrets/
+
+# OS / editor local files
+.DS_Store
+._*
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# JavaScript dependencies and build output
+node_modules/
+dist/
+build/
+coverage/
+
+# Local runtime data and temporary outputs
+.cache/
+.tmp/
+tmp/
+logs/
+*.log
+*.sqlite
+*.sqlite3
+uploads/
+runtime-data/
+
+# User-authorized synthetic fixtures and source guides remain trackable.
+# Deliberately do not ignore PDFs or test-data/payslips/.

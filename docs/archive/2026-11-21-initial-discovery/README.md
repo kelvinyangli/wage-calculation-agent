@@ -1,0 +1,1 @@
+Superseded discovery records, preserved on 2026-11-21 at the user's request to restart after correcting source documents. Not part of the active validation set. Do not carry their decisions or blockers into the restarted project.
